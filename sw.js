@@ -1,8 +1,8 @@
-const CACHE_NAME = "chagok-tower-pwa-4274b910b0";
+const CACHE_NAME = "chagok-tower-pwa-536b90f823";
 const PRECACHE_URLS = [
   "./",
-  "./assets/index-DFnzuQuB.js",
-  "./assets/index-jwM_lUYz.css",
+  "./assets/index-9-bkmAGN.js",
+  "./assets/index-C0paNgV4.css",
   "./icon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512-maskable.png",
